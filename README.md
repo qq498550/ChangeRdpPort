@@ -37,9 +37,6 @@ python ChangeRdpPort.py
 # 安装 PyInstaller
 pip install pyinstaller
 
-# 运行打包脚本
-build.bat
-
 # 或手动执行：
 pyinstaller --onefile --windowed --name "ChangeRdpPort" --uac-admin ChangeRdpPort.py
 ```
